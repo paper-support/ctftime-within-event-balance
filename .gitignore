@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Build artifacts / intermediate outputs (never committed)
+_build/
+_build_sn/
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Local config & secrets (never commit real values — use environment variables)
+.env
+.env.*
+*.pem
+*.key
+credentials*
+secrets*
+*.cookie
+
+# Large raw inputs (public CTFtime scoreboards — not redistributed here)
+event_scores_enriched.csv
+event_scoreboard_audit.csv
